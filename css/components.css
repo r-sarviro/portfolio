@@ -610,36 +610,10 @@
 }
 
 /* Credentials */
-.creds-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: var(--space-6);
-}
-
 .cred-block {
   padding: var(--space-5);
   border: 1px solid var(--line);
   background: var(--surface-tint);
-}
-
-a.cred-block {
-  display: block;
-  color: inherit;
-  text-decoration: none;
-  transition: border-color 0.2s var(--ease), transform 0.25s var(--ease);
-}
-
-a.cred-block:hover {
-  border-color: var(--accent);
-  transform: translateY(-2px);
-}
-
-a.cred-block .cred-action {
-  display: inline-block;
-  margin-top: var(--space-3);
-  font-size: var(--text-sm);
-  font-weight: 600;
-  color: var(--accent-deep);
 }
 
 .cred-block h3 {
@@ -760,7 +734,6 @@ a.cred-block .cred-action {
     margin-top: var(--space-1);
   }
 
-  .creds-grid,
   .contact-panel {
     grid-template-columns: 1fr;
   }

@@ -42,7 +42,7 @@ index.html          # RU page
 en/index.html       # EN page
 css/                # tokens, base, layout, components
 js/main.js          # theme, nav, scroll header, reveal, share
-assets/             # portrait, OG covers, resume PDFs, certificate
+assets/             # portrait, OG covers, resume PDFs
 favicon.svg / .ico
 robots.txt
 sitemap.xml

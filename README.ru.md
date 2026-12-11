@@ -42,7 +42,7 @@ index.html          # RU-страница
 en/index.html       # EN-страница
 css/                # токены, base, layout, components
 js/main.js          # тема, навигация, sticky header, reveal, share
-assets/             # портрет, OG-обложки, PDF резюме, сертификат
+assets/             # портрет, OG-обложки, PDF резюме
 favicon.svg / .ico
 robots.txt
 sitemap.xml
